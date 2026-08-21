@@ -1,0 +1,7 @@
+{
+  "name": "Commute Umbrella & Traffic Alert",
+  "description": "Smart location-aware commute assistant that monitors weather forecasts, alerts you to pack an umbrella before departing tagged geofence locations, syncs with your calendar to suggest commute departure alert times, and delivers real-time traffic updates.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
